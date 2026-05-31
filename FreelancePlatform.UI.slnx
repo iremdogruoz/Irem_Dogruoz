@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FreelancePlatform.BL/FreelancePlatform.BL.csproj" />
+  <Project Path="FreelancePlatform.DAL/FreelancePlatform.DAL.csproj" />
+  <Project Path="FreelancePlatform.UI/FreelancePlatform.UI.csproj" />
+</Solution>
